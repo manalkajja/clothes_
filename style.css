@@ -1,0 +1,47 @@
+/* Navbar glass effect */
+.navbar-glass {
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 2px 15px rgba(0,0,0,0.1);
+}
+
+/* Hero modern */
+.hero-modern {
+    height: 70vh;
+    background: linear-gradient(135deg, #ff7e5f, #feb47b);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Gradient Button */
+.btn-gradient {
+    background: linear-gradient(45deg, #ff7e5f, #feb47b);
+    border: none;
+    color: #fff;
+    transition: 0.3s;
+}
+.btn-gradient:hover {
+    transform: scale(1.05);
+}
+
+/* Product Card Hover */
+.product-modern {
+    border: none;
+    border-radius: 15px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.product-modern:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+}
+
+/* Category Circle Hover */
+.category-modern img {
+    width: 120px;
+    height: 120px;
+    transition: transform 0.3s;
+}
+.category-modern:hover img {
+    transform: scale(1.1);
+}

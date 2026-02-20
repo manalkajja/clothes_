@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TrendCloth</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-light fixed-top navbar-glass">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#">Trendy</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto fw-bold">
+        <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#products">Products</a></li>
+        <li class="nav-item"><a class="nav-link" href="#categories">Categories</a></li>
+        <li class="nav-item"><a class="nav-link" href="#cart">Cart </a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<section id="home" class="hero-modern d-flex align-items-center justify-content-center text-center text-white">
+  <div class="container">
+    <h1 class="display-4 fw-bold">Upgrade Your Style</h1>
+    <p class="lead">Trendy clothes for Men, Women & Kids</p>
+    <a href="#products" class="btn btn-gradient btn-lg mt-3">Shop Now</a>
+  </div>
+</section>
+
+<!-- Products Section -->
+<section id="products" class="py-5">
+  <div class="container">
+    <h2 class="text-center mb-5 fw-bold"> our Products</h2>
+    <div class="row g-4">
+      <!-- Product Cards -->
+      <div class="col-md-3">
+        <div class="card product-modern h-100 text-center">
+          <img src="t-shirt.jpg" class="card-img-top rounded-3" alt="T-Shirt">
+          <div class="card-body">
+            <h5 class="card-title fw-bold">Men T-Shirt</h5>
+            <p class="card-text">130 DH</p>
+            <button class="btn btn-outline-dark add-cart"><i class="fa-solid fa-cart-plus"></i> Add</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="card product-modern h-100 text-center">
+          <img src="dress.jpg" class="card-img-top rounded-3" alt="Dress">
+          <div class="card-body">
+            <h5 class="card-title fw-bold">Women Dress</h5>
+            <p class="card-text">290 DH</p>
+            <button class="btn btn-outline-dark add-cart"><i class="fa-solid fa-cart-plus"></i> Add</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="card product-modern h-100 text-center">
+          <img src="jeans.jpg" class="card-img-top rounded-3" alt="Jeans">
+          <div class="card-body">
+            <h5 class="card-title fw-bold">Jeans</h5>
+            <p class="card-text">200 DH</p>
+            <button class="btn btn-outline-dark add-cart"><i class="fa-solid fa-cart-plus"></i> Add</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="card product-modern h-100 text-center">
+          <img src="jacket.jpg" class="card-img-top rounded-3" alt="Jacket">
+          <div class="card-body">
+            <h5 class="card-title fw-bold">Jacket</h5>
+            <p class="card-text">190 DH</p>
+            <button class="btn btn-outline-dark add-cart"><i class="fa-solid fa-cart-plus"></i> Add</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Categories Section -->
+<section id="categories" class="py-5 bg-light">
+  <div class="container">
+    <h2 class="text-center mb-5 fw-bold">Categories</h2>
+    <div class="row text-center g-4">
+      <div class="col-md-4">
+        <div class="category-modern p-4">
+          <img src="Homme T-Shirt.jpg" class="rounded-circle mb-2" alt="Men">
+          <h5 class="fw-bold">Men</h5>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="category-modern p-4">
+          <img src="dress (2).jpg" class="rounded-circle mb-2" alt="Women">
+          <h5 class="fw-bold">Women</h5>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="category-modern p-4">
+          <img src="Instagram.jpg" class="rounded-circle mb-2" alt="Kids">
+          <h5 class="fw-bold">Kids</h5>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Cart Section -->
+<section id="cart" class="py-5">
+  <div class="container">
+    <h2 class="text-center mb-4 fw-bold">Your Cart</h2>
+    <div class="table-responsive">
+      <table class="table table-bordered text-center">
+        <thead class="table-dark">
+          <tr>
+            <th>Product</th>
+            <th>Price</th>
+            <th>Quantity</th>
+            <th>Total</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody id="cart-items"></tbody>
+        <tfoot>
+          <tr>
+            <th colspan="4">Grand Total</th>
+            <th id="grand-total">$0</th>
+          </tr>
+        </tfoot>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-dark text-white text-center py-4">
+  <p>&copy; 2026 Trendy | Follow us 
+    <i class="fa-brands fa-facebook mx-1"></i>
+    <i class="fa-brands fa-instagram mx-1"></i>
+    <i class="fa-brands fa-twitter mx-1"></i>
+  </p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
